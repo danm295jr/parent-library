@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<ruleset name="ChocolateFactory">
+    <description>Chocolate Factory Coding Standard</description>
+    <rule ref="PSR12"/>
+    <file>src/</file>
+    <arg name="encoding" value="utf-8"/>
+    <arg name="colors"/>
+</ruleset>
